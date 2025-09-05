@@ -1,0 +1,14 @@
+{
+    "name": "aprendiz/contact-app",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Diego Montaño"
+        }
+    ],
+    "require": {}
+}
